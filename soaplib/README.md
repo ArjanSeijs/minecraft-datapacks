@@ -7,6 +7,7 @@ See `data/soaplib/function/api`
 
 ### Stable:
 * `soaplib:api/component/patch` apply modifier to items in player inventory
+* `soaplib:api/villager/trade/` Modifying Villager Trades
 
 
 ## Predicates

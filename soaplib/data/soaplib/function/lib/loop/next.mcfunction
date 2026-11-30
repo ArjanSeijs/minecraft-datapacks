@@ -1,8 +1,6 @@
 #> soaplib:loop/next
 # @context @s
 
-#$function soaplib:debug/debug {f:"soaplib:lib/loop/next",m:"$(function)"}
-
 execute unless data storage soaplib:exec loop.array[0] run return run data get storage soaplib:exec loop.next.index
 
 # Set next value

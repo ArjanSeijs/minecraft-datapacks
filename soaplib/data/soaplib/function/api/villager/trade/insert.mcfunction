@@ -1,4 +1,5 @@
 #> tradetweaks:lib/trade/insert
+# @api
 # @input index
 #   Trade index accessor (number or partial object)
 # @input trade

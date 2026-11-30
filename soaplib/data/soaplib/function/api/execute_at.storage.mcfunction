@@ -1,1 +1,0 @@
-$return run execute positioned $(x) $(y) $(z) in $(dimension) run function $(function) with $(storage) $(path)
