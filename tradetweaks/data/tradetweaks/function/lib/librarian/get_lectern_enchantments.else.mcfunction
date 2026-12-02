@@ -1,7 +1,10 @@
+# Keep in sync:
+# librarian/get_lectern_enchantments.else
+# level/librarian_5
 execute if predicate soaplib:api/villager/job/is_librarian run \
     function soaplib:api/villager/trade/set \
     {\
-        index: {sell:{components:{"minecraft:custom_data":{"tradetweaks:guide":1}}}},\
+        index: {sell:{components:{"minecraft:custom_data":{"tradetweaks:enchanted_book":1}}}},\
         trade: {\
             xp: 2, \
             priceMultiplier: 0.05f, \
