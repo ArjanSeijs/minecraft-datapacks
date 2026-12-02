@@ -6,6 +6,7 @@
 # @input storage
 # @input path
 
+execute unless data entity @s Brain.memories."minecraft:job_site" run return fail
 data modify storage soaplib:execute positioned.x set from entity @s Brain.memories."minecraft:job_site".value.pos[0]
 data modify storage soaplib:execute positioned.y set from entity @s Brain.memories."minecraft:job_site".value.pos[1]
 data modify storage soaplib:execute positioned.z set from entity @s Brain.memories."minecraft:job_site".value.pos[2]

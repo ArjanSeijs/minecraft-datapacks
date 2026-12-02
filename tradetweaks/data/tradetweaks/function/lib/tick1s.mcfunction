@@ -1,1 +1,2 @@
-execute as @e[type=minecraft:villager,tag=soaplib.lvl5] if predicate soaplib:api/villager/job/is_librarian run function tradetweaks:lib/librarian/get_lectern_enchantments
+# Once per second all librarians near players will run their lectern checking logic
+execute as @a as @e[type=minecraft:villager,tag=soaplib.lvl5,distance=..50] at @s if predicate soaplib:api/villager/job/is_librarian run function tradetweaks:lib/librarian/get_lectern_enchantments

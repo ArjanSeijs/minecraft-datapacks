@@ -1,4 +1,5 @@
 #> tradetweaks:lib/trade/add
+# @api
 # @input trade
 #   {xp: int, 
 #   buy: {id: id, count: int}, 
