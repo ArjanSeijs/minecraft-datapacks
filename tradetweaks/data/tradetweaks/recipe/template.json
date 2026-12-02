@@ -1,0 +1,94 @@
+{
+  "type": "minecraft:smithing_transform",
+  "base": "minecraft:enchanted_book",
+  "addition": "#tradetweaks:trim",
+  "template": "minecraft:writable_book",
+  "result": {
+    "id": "minecraft:written_book",
+    "components": {
+      "minecraft:custom_data": {
+        "tradetweaks:template": 1
+      },
+      "minecraft:custom_name": "✦ Enchanting Template ✦",
+      "minecraft:written_book_content": {
+        "pages": [
+          [
+            {
+              "text": ""
+            },
+            {
+              "text": "Enchanting Template",
+              "bold": true
+            },
+            {
+              "text": "\n\nA librarian can learn this",
+              "bold": false
+            },
+            {
+              "atlas": "minecraft:items",
+              "sprite": "minecraft:item/enchanted_book",
+              "color": "white"
+            },
+            {
+              "text": " enchantment if you put this template in their lectern.\n\n",
+              "bold": false
+            },
+            {
+              "text": "You can craft a template in a smithing table:\n[",
+              "bold": false
+            },
+            {
+              "sprite": "minecraft:item/writable_book",
+              "atlas": "minecraft:items",
+              "color": "white",
+              "hover_event": {
+                "action": "show_text",
+                "value": "Book and Quil"
+              }
+            },
+            {
+              "text": "][",
+              "bold": false
+            },
+            {
+              "sprite": "minecraft:item/enchanted_book",
+              "atlas": "minecraft:items",
+              "color": "white",
+              "hover_event": {
+                "action": "show_text",
+                "value": "Enchanted Book"
+              }
+            },
+            {
+              "text": "][",
+              "bold": false
+            },
+            {
+              "sprite": "minecraft:item/coast_armor_trim_smithing_template",
+              "atlas": "minecraft:items",
+              "color": "white",
+              "hover_event": {
+                "action": "show_text",
+                "value": "Any smithing trim"
+              }
+            },
+            {
+              "text": "]",
+              "bold": false
+            }
+          ]
+        ],
+        "title": {
+          "raw": "✦ Enchanting Template ✦"
+        },
+        "author": "✦✦✦",
+        "generation": 3
+      },
+      "minecraft:lore": [
+        "Placeable in lectern"
+      ],
+      "minecraft:item_model": "minecraft:mojang_banner_pattern",
+      "minecraft:rarity": "epic"
+    }
+  }
+}

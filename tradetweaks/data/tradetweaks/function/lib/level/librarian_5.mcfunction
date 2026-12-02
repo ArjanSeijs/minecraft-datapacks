@@ -1,7 +1,3 @@
-# Keep in sync with:
-# - debug/guide
-# - level/librarian_5
-# - librarian/get_lectern_enchantments.else
 execute if predicate soaplib:api/villager/job/is_librarian run \
     function soaplib:api/villager/trade/prepend \
     {\
@@ -23,10 +19,6 @@ execute if predicate soaplib:api/villager/job/is_librarian run \
                         pages: [\
                         [\
                             {text: "Enchanters Guide", bold: true},\
-                            {text: "\n\nThis Villager can learn enchantments by placing an ", bold: false},\
-                            {text: " Enchanting Template ", color: "light_purple", bold: false, italic: true},\
-                            {sprite: "minecraft:item/enchanted_book", atlas: "minecraft:items", color: "white"},\
-                            {text: " in their job station.", bold: false}\
                         ]\
                         ]\
                     },\
