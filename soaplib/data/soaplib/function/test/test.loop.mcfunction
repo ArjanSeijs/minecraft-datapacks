@@ -1,0 +1,1 @@
+function soaplib:api/array/loop {array: ["First","Second","Third"], callback:"soaplib:test/test.loop.1", args:{somevalue : "Hello!"}}
