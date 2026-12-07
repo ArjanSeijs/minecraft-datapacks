@@ -1,0 +1,2 @@
+scoreboard objectives add tradetweaks.lastrestock dummy
+scoreboard objectives add tradetweaks.lastrestock.compare dummy

@@ -1,4 +1,4 @@
 {
-    "values": ["tradetweaks:lib/tick1s"],
+    "values": ["tradetweaks:tick1s"],
     "replace": false
 }

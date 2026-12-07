@@ -26,7 +26,7 @@ execute if predicate soaplib:api/villager/job/is_librarian run \
                             {text: "\n\nThis Villager can learn enchantments by placing an ", bold: false},\
                             {text: " Enchanting Template ", color: "light_purple", bold: false, italic: true},\
                             {sprite: "minecraft:item/enchanted_book", atlas: "minecraft:items", color: "white"},\
-                            {text: " in their lectern.\n\n"},\
+                            {text: " in their lectern. It will update on the next restock.\n\n"},\
                             {text: "You can craft a template in a smithing table:\n[", bold: false},\
                             {sprite: "minecraft:item/writable_book", atlas: "minecraft:items", color: "white", hover_event: {\
                                 action: "show_text",\
