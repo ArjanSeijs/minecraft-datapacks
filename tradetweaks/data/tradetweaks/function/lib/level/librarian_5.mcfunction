@@ -7,7 +7,7 @@ execute if predicate soaplib:api/villager/job/is_librarian run \
         trade: {\
             xp: 2, \
             priceMultiplier: 0.05f, \
-            maxUses: 256, \
+            maxUses: 12, \
             demand: -32,\
             buy: {id: "minecraft:emerald", count: 1}, \
             buyB: {id: "minecraft:book", count: 1}, \
@@ -50,6 +50,5 @@ execute if predicate soaplib:api/villager/job/is_librarian run \
                     "minecraft:custom_data": {"tradetweaks:guide":1},\
                 }\
             },\
-            demand: -32\
         }\
     }
