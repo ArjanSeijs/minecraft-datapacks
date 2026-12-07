@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "minecraft:entity_type": "minecraft:villager",
+    "nbt": "{Offers:{Recipes:[{sell:{id:\"minecraft:enchanted_book\",components:{\"minecraft:custom_data\":{\"tradetweaks:enchanted_book\":1}}}}]}}"
+  }
+}

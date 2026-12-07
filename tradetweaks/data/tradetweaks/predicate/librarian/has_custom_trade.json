@@ -1,0 +1,7 @@
+{
+    "type": "minecraft:any_of",
+    "terms": [
+        "tradetweaks:librarian/has_enchanted_trade",
+        "tradetweaks:librarian/has_guide_trade"
+    ]
+}
