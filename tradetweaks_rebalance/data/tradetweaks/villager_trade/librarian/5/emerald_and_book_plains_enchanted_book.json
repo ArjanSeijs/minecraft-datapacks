@@ -9,22 +9,6 @@
       "include_additional_cost_component": true,
       "only_compatible": false,
       "options": "#tradetweaks:trades/temperate_special"
-    },
-    {
-      "type": "minecraft:filtered",
-      "item_filter": {
-        "items": "minecraft:enchanted_book",
-        "predicates": {
-          "minecraft:stored_enchantments": [
-            {
-              "levels": 3
-            }
-          ]
-        }
-      },
-      "on_fail": {
-        "type": "minecraft:discard"
-      }
     }
   ],
   "gives": {
