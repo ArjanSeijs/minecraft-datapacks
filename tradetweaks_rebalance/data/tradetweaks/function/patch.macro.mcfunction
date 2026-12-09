@@ -1,0 +1,2 @@
+$data modify entity @s Offers.Recipes[{sell:{components:{"minecraft:stored_enchantments":{"$(enchantment)":$(ilvl)}}}}]\
+.sell.components."minecraft:stored_enchantments"."$(enchantment)" set value $(lvl)
