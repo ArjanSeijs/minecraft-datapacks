@@ -1,6 +1,6 @@
 #> soaplib:api/execute/positioned.storage
 # Execute function with arguments at specific position
-# equivalent to `/function <callback> with <storage> <path>` executed at position x y z in dimension
+# equivalent to `/function <callback> with <cb_args_storage> <cb_args_path>` executed at position x y z in dimension
 # @api
 # @see soaplib:api/execute/positioned.args
 # @example
@@ -11,6 +11,6 @@
 # @input z
 # @input dimension
 # @input callback
-# @input storage
-# @input path
-$return run execute positioned $(x) $(y) $(z) in $(dimension) run function $(callback) with $(storage) $(path)
+# @input cb_args_storage
+# @input cb_args_path
+$return run execute positioned $(x) $(y) $(z) in $(dimension) run function $(callback) with $(cb_args_storage) $(cb_args_path)

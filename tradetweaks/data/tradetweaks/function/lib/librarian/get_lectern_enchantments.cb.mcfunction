@@ -1,4 +1,4 @@
-#> tradetweaks:lib/librarian/get_lectern_enchantments.1
+#> tradetweaks:lib/librarian/get_lectern_enchantments.cb
 # @context Villager, Positioned on jobsite
 
 # Preconditions
