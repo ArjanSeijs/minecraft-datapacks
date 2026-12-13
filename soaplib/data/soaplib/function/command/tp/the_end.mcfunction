@@ -1,0 +1,1 @@
+function soaplib:command/tp/macro {dimension:"minecraft:the_end"}
