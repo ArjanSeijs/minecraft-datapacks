@@ -1,0 +1,1 @@
+$execute as @e[type=minecraft:wolf,limit=1,sort=nearest,distance=..0.5] run return run function tradepets:lib/trade_pet.1 {UUID:$(UUID)}

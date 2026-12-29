@@ -1,0 +1,1 @@
+return run function tradepets:lib/trade_pet with entity @s

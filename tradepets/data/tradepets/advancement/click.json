@@ -15,6 +15,6 @@
     }
   },
   "rewards": {
-    "function": "tradepets:raycast/start"
+    "function": "tradepets:lib/raycast/start"
   }
 }
