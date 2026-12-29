@@ -1,0 +1,17 @@
+{
+    "display": {
+        "title": "Pet Trading",
+        "description": "Transfer pet ownership",
+        "icon": {
+            "id": "minecraft:wolf_armor"
+        },
+        "show_toast": false,
+        "announce_to_chat": false
+    },
+    "parent": "global:eternalsoap",
+    "criteria": {
+        "trigger": {
+            "trigger": "minecraft:tick"
+        }
+    }
+}
