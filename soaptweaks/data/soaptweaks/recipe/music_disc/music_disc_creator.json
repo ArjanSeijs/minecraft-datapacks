@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smithing_transform",
+  "base": [
+    "minecraft:music_disc_creator"
+  ],
+  "addition": "minecraft:gold_ingot",
+  "template": "#soaptweaks:music_disc",
+  "result": {
+    "id": "minecraft:music_disc_creator",
+    "count": 2
+  }
+}
