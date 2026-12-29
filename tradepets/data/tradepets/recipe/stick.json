@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": "minecraft:bone",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "B  ",
+    " S ",
+    "  S"
+  ],
+  "result": {
+    "id": "minecraft:stick",
+    "components": {
+      "minecraft:rarity": "uncommon",
+      "minecraft:custom_data": {
+        "pettrades": "tradestick"
+      },
+      "minecraft:item_name": "Pet Trade Wand",
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:consumable": {
+        "animation": "bow",
+        "consume_seconds": 999999999
+      },
+      "minecraft:attribute_modifiers": [
+        {
+            "operation": "add_multiplied_total",
+            "type": "minecraft:entity_interaction_range",
+            "amount": -1,
+            "id": "pettrades:tradestick",
+            "display": {
+            "type": "hidden"
+          }
+        }
+      ],
+      "minecraft:use_cooldown": {
+        "seconds": 5,
+        "cooldown_group": "pettrades:tradestick"
+      }
+    }
+  }
+}

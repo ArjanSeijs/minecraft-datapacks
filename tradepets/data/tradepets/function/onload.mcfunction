@@ -1,0 +1,1 @@
+scoreboard objectives add tradepets.cooldown dummy
